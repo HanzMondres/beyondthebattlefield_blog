@@ -3,7 +3,7 @@
 :root {
     --bg: #E8E4D9;
     --ink: #000000;
-    --line: 5px;            /* line thickness: desktop */
+    --line: 5px;            
     --font-display: 'Abril Fatface', serif;
     --font-body: 'Lora', serif;
     --font-sources: '42dot Sans', sans-serif;
@@ -21,7 +21,6 @@ html {
 
 body {
     background-color: var(--bg);
-    /* Optional paper texture from your Figma. Put the file at Images/Texture.jpg */
     background-image: url('Images/Texture.jpg');
     background-size: cover;
     background-attachment: fixed;
@@ -29,8 +28,6 @@ body {
     font-family: var(--font-body);
     font-size: 16px;
 }
-
-/* ---------- MASTHEAD ---------- */
 
 .masthead {
     width: 100%;
@@ -107,7 +104,6 @@ body {
     display: block;
 }
 
-/* diagonal decorations beside the title */
 .deco {
     position: absolute;
     top: 30px;
@@ -134,8 +130,6 @@ body {
     text-transform: uppercase;
     line-height: 1.2;
 }
-
-/* ---------- MAIN ---------- */
 
 .main-content {
     width: 100%;
@@ -190,7 +184,6 @@ body {
     object-fit: contain;
 }
 
-/* smaller hero role emblems */
 .article-image img.hero-img {
     width: 65%;
     max-height: 60vh;
@@ -209,8 +202,6 @@ body {
     text-align: center;
     margin-top: 5px;
 }
-
-/* ---------- FINAL FRAME: MY TAKE + FOOTER ---------- */
 
 .final-frame {
     display: flex;
@@ -246,7 +237,6 @@ body {
     line-height: 1.5;
 }
 
-/* ---------- SOURCES ---------- */
 
 .sources-section {
     padding: 30px;
@@ -267,7 +257,6 @@ body {
     line-height: 1.7;
 }
 
-/* ---------- FOOTER ---------- */
 
 .site-footer {
     flex: 1;
@@ -324,15 +313,11 @@ body {
     font-size: 10px;
 }
 
-/* ====================================================
-   MOBILE  (iPhone Pro Max: ~440px wide, so 500px covers it)
-   ==================================================== */
 
 @media screen and (max-width: 500px) {
 
     :root {
-        --line: 3px;        /* line thickness: mobile */
-    }
+        --line: 3px;        
 
     body {
         background-attachment: scroll;
@@ -345,7 +330,6 @@ body {
         position: relative;
     }
 
-    /* hamburger menu */
     .navigation {
         justify-content: flex-end;
         padding: 10px 0 15px;
@@ -396,7 +380,6 @@ body {
         line-height: 1.15;
     }
 
-    /* "BEYOND THE" on line 1, "BATTLEFIELD" on line 2 */
     .masthead-title span:nth-child(-n+2) {
         display: inline;
     }
