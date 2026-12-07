@@ -2,193 +2,252 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Beyond the Battlefield</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- Header -->
-    <header>
-        <p>Issue No. 25</p>
-        <p>Hanz Kurt Jonie B. Mondres</p>
-        <p>November 14, 2026</p>
-        <h1>Beyond the Battlefield</h1>
-        <img src="images/banner.jpg" alt="Mobile Legends: Bang Bang heroes banner">
+    <header class="masthead">
+
+        <nav class="navigation">
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">&#8801;</button>
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+            </div>
+        </nav>
+
+        <div class="header-info">
+            <p>Issue No. 25</p>
+            <p>Hanz Kurt Jonie B. Mondres</p>
+            <p>November 14, 2026</p>
+        </div>
+
+        <div class="title-wrap">
+            <svg class="deco deco-left" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                <line x1="0" y1="0" x2="100" y2="100" vector-effect="non-scaling-stroke"/>
+                <line x1="55" y1="5" x2="100" y2="50" vector-effect="non-scaling-stroke"/>
+            </svg>
+
+            <h1 class="masthead-title">
+                <span>Beyond</span>
+                <span>the</span>
+                <span>Battlefield</span>
+            </h1>
+
+            <svg class="deco deco-right" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                <line x1="0" y1="100" x2="100" y2="0" vector-effect="non-scaling-stroke"/>
+                <line x1="0" y1="50" x2="45" y2="5" vector-effect="non-scaling-stroke"/>
+            </svg>
+        </div>
+
+        <div class="header-subtitle">
+            <h2>5 Things Every Mobile Legends Player Should Know</h2>
+        </div>
+
     </header>
 
-    <!-- Navigation -->
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#hero-roles">Hero Roles</a>
-        <a href="#map-awareness">Map Awareness</a>
-        <a href="#teamwork">Teamwork</a>
-        <a href="#items">Items &amp; Spells</a>
-        <a href="#balance">Balance</a>
-        <a href="#contact">Author</a>
-    </nav>
+    <main class="main-content">
 
-    <!-- Main Content -->
-    <main>
+        <section class="intro-section" id="home">
 
-        <!-- Introduction -->
-        <section id="home">
-            <h2>5 Things Every Mobile Legends Player Should Know</h2>
-            <p>
-                Mobile Legends: Bang Bang is more than just a mobile game; it is a world
-                of strategy, teamwork, competition, and exciting challenges. With its
-                diverse heroes and unique gameplay, it has captured the interest of
-                millions of players. This blog shares five important things every
-                player should know to improve their gaming experience.
-            </p>
-            <img src="images/battlefield-map.png" alt="Mobile Legends battlefield map">
-        </section>
-
-        <!-- Article 01 -->
-        <section id="hero-roles">
-            <article>
-                <h2>01. Understand the Different Hero Roles</h2>
-                <ul>
-                    <li>Assassin</li>
-                    <li>Fighter</li>
-                    <li>Mage</li>
-                    <li>Marksman</li>
-                    <li>Support</li>
-                    <li>Tank</li>
-                </ul>
+            <div class="intro-text">
                 <p>
-                    Every hero has a role&mdash;Tank, Fighter, Assassin, Mage, Marksman,
-                    or Support. Knowing their purpose helps you build a balanced team
-                    and choose the right hero for your playstyle.
+                    Mobile Legends: Bang Bang is more than just a mobile game;
+                    it is a world of strategy, teamwork, competition, and
+                    exciting challenges. With its diverse heroes and unique
+                    gameplay, it has captured the interest of millions of
+                    players. This blog shares five important things every
+                    player should know to improve their gaming experience.
                 </p>
-            </article>
+            </div>
+
+            <figure class="intro-image">
+                <img src="Images/3d battlefield.png" alt="3D Floating Battlefield Island">
+                <figcaption class="image-source">
+                    3D Floating Battlefield Island (MOONTON / Mobile Legends: Bang Bang Wiki)
+                </figcaption>
+            </figure>
+
         </section>
 
-        <!-- Article 02 -->
-        <section id="map-awareness">
-            <article>
-                <img src="images/minimap.png" alt="Mobile Legends minimap">
-                <h2>02. Learn the Importance of Map Awareness</h2>
+        <section class="article-section" id="hero-roles">
+
+            <div class="article-text">
+                <h2>01 Understand the Different Hero Role</h2>
                 <p>
-                    Always check the minimap! It helps you track enemies, support
-                    teammates, and notice opportunities to attack or defend objectives.
+                    Every hero has a role—Tank, Fighter, Assassin, Mage,
+                    Marksman, or Support. Knowing their purpose helps you
+                    build a balanced team and choose the right hero for
+                    your playstyle.
                 </p>
-            </article>
+            </div>
+
+            <figure class="article-image">
+                <img class="hero-img" src="Images/Hero roles.png" alt="Six Hero Role Emblems">
+                <figcaption class="image-source">
+                    6 Hero Role Emblems (MOONTON / Gamers Decide)
+                </figcaption>
+            </figure>
+
         </section>
 
-        <!-- Article 03 -->
-        <section id="teamwork">
-            <article>
-                <h2>03. Prioritize Teamwork Over Individual Performance</h2>
-                <img src="images/teamfight.png" alt="Team fight in Mobile Legends">
+        <section class="article-section" id="map-awareness">
+
+            <div class="article-text">
+                <h2>02 Learn the Importance of Map Awareness</h2>
                 <p>
-                    Although individual skills are important, Mobile Legends is
-                    fundamentally a team-based game. Players need to communicate,
-                    cooperate, and coordinate their strategies to achieve victory.
-                    Even highly skilled players may struggle when they do not work
-                    together with their teammates.
+                    Always check the minimap! It helps you track enemies,
+                    support teammates, and notice opportunities to attack
+                    or defend objectives.
                 </p>
+            </div>
+
+            <figure class="article-image">
+                <img class="shape-blob" src="Images/Minimap.jpg" alt="Mobile Legends minimap">
+                <figcaption class="image-source">
+                    Expanded minimap (Gamers Decide / MOONTON)
+                </figcaption>
+            </figure>
+
+        </section>
+
+        <section class="article-section" id="teamwork">
+
+            <div class="article-text">
+                <h2>03 Prioritize Teamwork Over Individual Performance</h2>
                 <p>
-                    Simple actions such as helping teammates, responding to signals,
-                    participating in team fights, and protecting important objectives
-                    can make a significant difference. Remember that winning is not
-                    always about getting the most eliminations but about contributing
-                    to the team's overall success.
+                    Although individual skills are important, Mobile Legends
+                    is fundamentally a team-based game. Players need to
+                    communicate, cooperate, and coordinate their strategies
+                    to achieve victory. Even highly skilled players may
+                    struggle when they do not work together with their teammates.
                 </p>
-            </article>
+            </div>
+
+            <figure class="article-image">
+                <img class="shape-left" src="Images/Turtle dance.jpg" alt="Mobile Legends turtle fight">
+                <figcaption class="image-source">
+                    Late game turtle dance (MOONTON)
+                </figcaption>
+            </figure>
+
         </section>
 
-        <!-- Article 04 -->
-        <section id="items">
-            <article>
-                <h2>04. Understand Items, Emblems, and Spells</h2>
+        <section class="article-section" id="items">
+
+            <div class="article-text">
+                <h2>04 Understand Items, Emblems, and Spells</h2>
                 <p>
-                    Items and emblems enhance your hero's strength, while battle spells
-                    give you extra advantages. Learn the best combinations for your
-                    hero and adapt to the match.
+                    Items and emblems enhance your hero's strength, while
+                    battle spells give you extra advantages. Learn the
+                    best combinations for your hero and adapt to the match.
                 </p>
-                <img src="images/shop.png" alt="Mobile Legends item shop">
-            </article>
+            </div>
+
+            <figure class="article-image">
+                <img class="shape-rounded" src="Images/Item.jpg" alt="Mobile Legends equipment shop">
+                <figcaption class="image-source">
+                    In-Game Equipment Shop (MOONTON / Mobile Legends: Bang Bang)
+                </figcaption>
+            </figure>
+
         </section>
 
-        <!-- Article 05 -->
-        <section id="balance">
-            <article>
-                <img src="images/playing.jpg" alt="Person playing Mobile Legends on a phone">
-                <h2>05. Practice, Be Patient, and Maintain a Healthy Balance</h2>
+        <section class="article-section" id="balance">
+
+            <div class="article-text">
+                <h2>05 Practice, Be Patient, and Maintain Healthy Balance</h2>
                 <p>
-                    Improvement takes time. Keep practicing, learn from your mistakes,
-                    and don't get discouraged. Most importantly, enjoy the game while
-                    also managing your studies, rest, and real-life responsibilities.
+                    Improvement takes time. Keep practicing, learn from your
+                    mistakes, and don't get discouraged. Most importantly,
+                    enjoy the game while also managing your studies, rest,
+                    and real-life responsibilities.
                 </p>
-            </article>
-        </section>
+            </div>
 
-        <!-- Conclusion -->
-        <section id="conclusion">
-            <h2>Conclusion</h2>
-            <p>
-                Mobile Legends: Bang Bang offers an exciting and challenging
-                experience. By understanding hero roles, improving map awareness,
-                working as a team, and playing responsibly, you can become a better
-                player and truly enjoy every match.
-            </p>
-        </section>
+            <figure class="article-image">
+                <img class="shape-left" src="Images/Man playing.jpg" alt="Person playing Mobile Legends on a phone">
+                <figcaption class="image-source">
+                    Hands-on mobile gameplay (NoypiGeeks)
+                </figcaption>
+            </figure>
 
-        <!-- About the Author -->
-        <section id="contact">
-            <h2>About the Author</h2>
-            <p>Created by: Hanz Kurt Jonie B. Mondres</p>
         </section>
 
     </main>
 
-    <!-- Footer -->
-    <footer>
-        <p
-<footer class="site-footer">
+    <div class="final-frame">
 
-  <div class="footer-content">
+        <section class="my-take-section">
+            <h2>My Take</h2>
+            <p>
+                Mobile Legends: Bang Bang offers an exciting and challenging
+                experience. By understanding hero roles, improving map
+                awareness, working as a team, and playing responsibly, you can
+                become a better player and truly enjoy every match.
+            </p>
+        </section>
 
-    <!-- LEFT: AUTHOR PROFILE -->
-    <div class="footer-profile">
-      <div class="footer-logo">HM</div>
+    <footer class="site-footer">
 
-      <p class="author-name">Hanz Kurt Jonie B. Mondres</p>
-      <p>BS Information Technology</p>
-      <p>Caraga State University</p>
+        <div class="footer-content">
+
+            <div class="footer-profile">
+                <div class="footer-logo">HM</div>
+                <p>
+                    Hanz Kurt Jonie B. Mondres<br>
+                    BS Information Technology<br>
+                    Caraga State University
+                </p>
+            </div>
+
+            <div class="footer-about" id="about">
+                <h3>About the Writer</h3>
+                <p>
+                    Hello there! I'm Hanz Kurt Jonie B. Mondres, a BS
+                    Information Technology student at Caraga State University,
+                    and an MLBB player myself. If you're wondering why my
+                    replies are late, I'm probably just playing or sleeping.
+                </p>
+            </div>
+
+            <div class="footer-contacts">
+                <h3>Contacts</h3>
+                <p>
+                    0950 141 6927<br>
+                    @Hanz Mondres<br>
+                    @heyn_zzz
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Beyond The Battlefield. Hanz Kurt Jonie B. Mondres. All rights reserved.</p>
+        </div>
+
+    </footer>
+
     </div>
 
-    <!-- CENTER: ABOUT THE WRITER -->
-    <div class="footer-about">
-      <h3>ABOUT THE WRITER</h3>
+    <script>
+        const toggle = document.getElementById('menuToggle');
+        const links = document.getElementById('navLinks');
 
-      <p>
-        Hello there! I'm Hanz Kurt Jonie B. Mondres, a BS
-        Information Technology student at Caraga State
-        University, and an MLBB player myself. If you're
-        wondering why my replies are late, I'm probably
-        just playing or sleeping.
-      </p>
-    </div>
+        toggle.addEventListener('click', () => {
+            const open = links.classList.toggle('open');
+            toggle.setAttribute('aria-expanded', open);
+        });
 
-    <!-- RIGHT: CONTACTS -->
-    <div class="footer-contacts">
-      <h3>CONTACTS</h3>
+        links.querySelectorAll('a').forEach(a =>
+            a.addEventListener('click', () => {
+                links.classList.remove('open');
+                toggle.setAttribute('aria-expanded', 'false');
+            })
+        );
+    </script>
 
-      <p>Your phone number</p>
-      <p>@Hanz Mondres</p>
-      <p>@heyn_zzz</p>
-    </div>
-
-  </div>
-
-  <!-- COPYRIGHT -->
-  <div class="footer-bottom">
-    <p>
-      © 2026 Beyond The Battlefield Hanz Kurt Jonie B. Mondres.
-      All rights reserved.
-    </p>
-  </div>
-
-</footer>
+</body>
+</html>
